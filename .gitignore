@@ -1,0 +1,4 @@
+
+# ruflo / claude-flow runtime state (GLOBAL ADR-0012: ruflo uninstalled)
+.claude-flow/
+.swarm/
